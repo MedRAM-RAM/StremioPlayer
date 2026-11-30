@@ -1,0 +1,16 @@
+# Android
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.iml
+.idea/
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+!debug.keystore
+kotlin-compiler-*
